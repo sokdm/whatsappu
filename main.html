@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/css/all.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whatsapp</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .main{
+            justify-content: center;
+            align-items: center;
+            display: flex;
+        }
+
+        .container{
+            border-radius: 15px;
+            background: #111b21;
+            color: #e9edef;
+            min-height: 100vh;
+            width: 320px;
+        }
+        
+        .container h1{
+            margin: 10px;
+            margin-bottom: 26px;
+            
+        }
+
+        .container h1 i{
+            margin-left: 119px;
+            font-size: 20px;
+        }
+        
+        button{
+            border-radius: 20px;
+            width: 92%;
+            padding: 12px;
+            margin: 13px;
+            margin-top: -8px;
+            background: #666;
+            text-align: left;
+            border: none;
+            cursor: pointer;
+        }
+
+        button i{
+        padding: 3px;
+        }
+
+        button span{
+            margin: 5px;
+        }
+
+        .menu{
+            display: flex;
+            gap: 10px;
+            margin: 5px;
+            color: #8696a0;
+        }
+
+        .menu span{
+            border-radius: 50px;
+            background: #666;
+            font-size: 13px;
+            padding: 5px;
+            margin-bottom: 7px;
+        }
+
+        .hero{
+            margin: 10px;
+            padding-top: 10px;
+            margin-bottom: 26px;
+            color: #666;
+        }
+
+        .hero span{
+            margin: 21px;
+        }
+
+        .chat-list{
+            color: white;
+            background: #111b21;
+        }
+
+        .chat{
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            gap: 15px;
+            border-bottom: 1px solid #263238;
+            text-decoration: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .chat img{
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .chat-info{
+            flex: 1;
+        }
+
+        .chat-info h3{
+            margin: 0 0 8px;
+            font-size: 16px;
+        }
+
+        .chat-info p{
+            margin: 0;
+            color: #aebac1;
+            font-size: 14px;
+        }
+
+        .chat-info i{
+            color: #53bdeb;
+        }
+
+        .chat small{
+            color: #aebac1;
+            font-size: 12px;
+        }
+
+
+        .nav{
+            display: flex;
+            justify-content: space-between;
+            background: #111b21;
+            padding: 10px;
+            padding-top: 38px;
+        }
+
+        .items{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            color: white;
+            font-size: 14px;
+        }
+
+        .items i{
+            font-size: 22px;
+        }
+
+      
+        
+       
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="container">
+            <h1>Whatsapp<i class="fa-solid fa-ellipsis-v"></i></h1>
+            
+    
+            <button>
+                <i class="fa-solid fa-search"></i><span>Ask Meta AI or Search</span>
+            </button>
+            
+            <div class="menu">
+                <span>all</span>
+                <span>Unread 23</span>
+                <span>Favourites</span>
+                <span>Groups 14</span>
+                <span>+</span>
+            </div>
+
+            <div class="hero">
+                <i class="fa-solid fa-box-archive"></i><span>Archived</span>
+            </div>
+
+            <div class="chat-list">
+
+                <a href="#" class="chat">
+                    <img src="/images/fashion.jpg">
+                    <div class="chat-info">
+                        <h3>Gods time</h3>
+                        <p><i class="fa-solid fa-check-double"></i>e sharp na</p>
+                    </div>
+                    <small>2:30 PM</small>
+                </a>
+
+                <a href="#" class="chat">
+                    <img src="/images/shoes.jpg">
+                    <div class="chat-info">
+                        <h3>Favour</h3>
+                        <p><i class="fa-solid fa-check-double"></i>okay baby</p>
+                    </div>
+                    <small>2:38 PM</small>
+                </a>
+
+                <a href="#" class="chat">
+                    <img src="/images/headset.jpg">
+                    <div class="chat-info">
+                        <h3>Blood</h3>
+                        <p><i class="fa-solid fa-check-double"></i>i dey ur side</p>
+                    </div>
+                    <small>12:50 PM</small>
+                </a>
+
+                <a href="#" class="chat">
+                    <img src="/images/denim- jacket.jpg">
+                    <div class="chat-info">
+                        <h3>Prisca</h3>
+                        <p><i class="fa-solid fa-check-double"></i>thank you</p>
+                    </div>
+                    <small>1:05 PM</small>
+                </a>
+
+
+
+
+            </div>
+
+            
+            <div class="nav">
+                <div class="items">
+                  <i class="fa-solid fa-message"></i>
+                  <span>Chats</span>
+                </div>
+
+                <div class="items">
+                    <i class="fa-solid fa-circle-notch"></i>
+                    <span>Updates</span>
+                </div>
+
+                <div class="items">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Communities</span>
+                </div>
+
+                <div class="items">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Calls</span>
+                </div>
+
+                <div class="items">
+                    <i class="fa-solid fa-circle"></i>
+                    <span>You</span>
+                </div>
+
+
+            </div>
+            
+        
+            
+        </div>
+    </div>
+    
+</body>
+</html>
